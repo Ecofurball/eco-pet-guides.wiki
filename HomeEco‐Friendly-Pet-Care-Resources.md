@@ -11,6 +11,9 @@ Sustainability doesn’t stop at home — it includes our pets too. EcoFurball p
 - ✅ Green Pet Tips (low-waste lifestyle ideas)  
   https://ecofurball.com/green-pet-tips/
 
+- ✅ How to Reduce Microplastics in Your Pet’s Routine (Simple Daily Habits That Actually Work) 
+  https://ecofurball.com/reduce-microplastics-in-your-pets-routine/
+
 More guides available at: **https://ecofurball.com**
 
 This page is part of a sustainability learning archive.
