@@ -17,6 +17,12 @@ Sustainability doesn’t stop at home — it includes our pets too. EcoFurball p
 - ✅ The Truth About Catnip Sustainability: Soil Impact, Water Use, and Regrowth Cycles
   https://ecofurball.com/catnip-sustainability-soil-water-regrowth/
 
+- ✅ Natural Flea Prevention for Pets: Effective, Eco-Friendly Ways to Keep Dogs and Cats Pest-Free
+  https://ecofurball.com/natural-flea-prevention-for-pets/
+
+- ✅ Full Resource Hub
+  https://ecofurball-link-hub-473689506510.europe-west1.run.app/
+
 More guides available at: **https://ecofurball.com**
 
 This page is part of a sustainability learning archive.
