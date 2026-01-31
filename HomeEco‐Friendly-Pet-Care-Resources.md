@@ -20,6 +20,10 @@ Sustainability doesn’t stop at home — it includes our pets too. EcoFurball p
 - ✅ Natural Flea Prevention for Pets: Effective, Eco-Friendly Ways to Keep Dogs and Cats Pest-Free
   https://ecofurball.com/natural-flea-prevention-for-pets/
 
+- ✅ Eco-Friendly Pet Cleaning Products: What’s Actually Safe, Sustainable, and Effective?
+https://ecofurball.com/eco-friendly-pet-cleaning-products/
+
+
 - ✅ Full Resource Hub
   https://ecofurball-link-hub-473689506510.europe-west1.run.app/
 
