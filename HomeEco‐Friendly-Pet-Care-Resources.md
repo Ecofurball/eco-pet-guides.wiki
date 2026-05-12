@@ -14,6 +14,9 @@ https://ecofurball.com/are-eco-friendly-pet-toys-safe/
 Learn which materials are safest in this detailed breakdown of non-toxic and durable dog toy materials  
 https://ecofurball.com/what-materials-are-safest-for-dog-toys/
 
+Compare two of the most common natural fibre toy materials in this breakdown of hemp dog toys vs cotton, including durability, chewing safety, sustainability, and which material tends to last longer for most dogs  
+https://ecofurball.com/hemp-dog-toys-vs-cotton/
+
 Discover safer everyday options with our guide to eco-friendly pet bowls and the materials to avoid  
 https://ecofurball.com/eco-friendly-pet-bowls/
 
