@@ -12,7 +12,6 @@ If you’re evaluating safety across different materials and product types, this
 https://ecofurball.com/are-eco-friendly-pet-toys-safe/
 
 Understand how reclaimed plastics, recycled fabrics, and reused materials perform from both a safety and sustainability perspective in this guide to recycled pet toy safety
-
 https://ecofurball.com/recycled-pet-toys-safety-guide/
 
 Recycled pet products can reduce waste significantly, but material sourcing, durability, and manufacturing quality all influence whether a product is genuinely safe for everyday use.
